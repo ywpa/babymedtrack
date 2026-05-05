@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BabyMedTrack</string>
+    <string name="title_activity_main">BabyMedTrack</string>
+    <string name="package_name">com.babymedtrack.app</string>
+    <string name="custom_url_scheme">com.babymedtrack.app</string>
+</resources>
